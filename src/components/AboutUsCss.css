@@ -1,0 +1,32 @@
+.container {
+    background: linear-gradient(135deg, #4974a9 60%, #6e9edc 100%);
+    border-radius: 2rem;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.22), 0 1.5px 8px rgba(76, 110, 180, 0.12);
+    padding: 3rem 2.5rem 2.5rem 2.5rem;
+    max-width: 750px;
+    margin: 3rem auto 2rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1.5px solid #fff3;
+    transition: box-shadow 0.2s;
+}
+
+.website-title{
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+    font-size: 2rem;
+    margin-left: 0;
+    text-align: center;
+    width: 100%;
+}
+
+.about-us-text{
+    color: #f0f4fa;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}

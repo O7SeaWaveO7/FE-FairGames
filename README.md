@@ -1,0 +1,1 @@
+This is the front end of our game review platform, built using React. It allows users to enable dark mode, view other players’ profiles, save and browse their favorite games, and take part in discussions with the community.

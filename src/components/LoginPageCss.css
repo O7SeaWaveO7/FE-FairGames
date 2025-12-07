@@ -1,0 +1,63 @@
+
+.login-page-container {
+  display: flex;
+  height: 100vh;   
+  width: 100vw;   
+  margin: 0;
+}
+
+
+.login-page-image-container {
+  flex: 0 0 50vw;  
+  height: 100vh;    
+  overflow: hidden; 
+}
+
+.login-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center; 
+  display: block;
+}
+
+.login-page-form {
+  position: relative;
+  flex: 0 0 50vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 6rem; 
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.site-title-container {
+  position: absolute;
+  top: 5rem;
+  width: 100%;
+  text-align: center;
+}
+
+.site-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: white;
+}
+
+
+@media (max-width: 768px) {
+  .login-page-container {
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .login-page-image-container,
+  .login-page-form {
+    flex: unset;
+    width: 100vw;
+    height: 50vh;
+  }
+}

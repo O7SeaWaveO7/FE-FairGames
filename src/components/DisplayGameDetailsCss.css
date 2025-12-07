@@ -1,0 +1,247 @@
+.display-game-card {
+    margin: 2rem auto;
+    background: 
+        linear-gradient(rgba(30,53,80,0.85), rgba(30,53,80,0.92)),
+        url("./Images/background-login.png"); 
+    background-size: contain;
+    background-position: center;
+    border-radius: 2rem;
+    max-width: 900px;
+    padding: 2.5rem 2.5rem 2rem 2.5rem;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+}
+
+.display-game-img {
+    width: 30%;
+    height: 30%;
+    object-fit: cover;
+    border-radius: 1rem; 
+    margin-bottom: 2rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.display-game-title {
+  color: #fff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+.display-game-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin: 1.2rem 0 0.7rem 0;
+}
+
+.display-game-star {
+  color: #FFD700;
+  font-size: 1.4rem;
+}
+
+.display-game-rating {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-left: 0.7rem;
+}
+
+.display-game-reviews {
+  color: #b3c1d1;
+  font-size: 1.1rem;
+}
+
+.display-game-btn:last-child {
+  margin-bottom: 0;
+}
+
+/*game info*/
+.game-info-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.game-info-list li {
+    color: #dbeafe;
+    margin-bottom: 0.7rem;
+    font-size: 23px;
+}
+
+.game-info-label {
+    display: inline-block;
+    background: #f5a73a;
+    color: #fff;
+    border-radius: 0.6rem;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 0.3rem;
+    margin-right: 5px;
+}
+
+/*add review*/
+.add-review {
+  display: flex;
+  align-items: flex-start;
+  margin: 2rem 0;
+  gap: 1.2rem;
+  padding-left: 1.3rem;
+}
+
+.user-review-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.user-pfp{
+  width: 48px;
+  height:48px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 0;
+  border: 2px solid #fff;
+  display: block;
+}
+
+.user-review-section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.2rem;
+}
+
+.user-review-description {
+  color: #dbeafe;
+  font-size: 23px;
+  flex: 1;
+  margin-top: 16px;
+  align-self: flex-start; 
+}
+
+.post-review-button {
+  padding: 1rem 2.8rem;
+  border-radius: 2rem;
+  border: none;
+  background: #fff;
+  color: #2d4c68;
+  font-weight: 600;
+  font-size: 20px;
+  font-weight: 200px;
+  cursor: pointer;
+  margin-bottom: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+/*edit, delete buttons*/
+.display-game-button, .edit-delete-button{
+  padding: 0.5rem 1.5rem;
+  border-radius: 1.2rem;
+  border: none;
+  background: #f5a73a;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  transition: background 0.2s;
+}
+
+.display-game-btn:hover, .edit-delete-button:hover {
+  background: #ffb347;
+  color: #223a54;
+}
+
+.edit-delete-button {
+  background: #e74c3c;
+}
+
+/*review section*/
+.reviews-container{
+    margin: 2rem auto;
+    border-radius: 2rem;
+    max-width: 900px;
+    padding: 2.5rem 2.5rem 2rem 2.5rem;
+}
+
+.divider-line{
+    border: 1px solid #f5a73a;
+    margin: 2rem 0;
+}
+
+.all-reviews-card{
+    background: #223a54;
+    border-radius: 1rem;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.2rem;
+    color: #dbeafe;
+}
+
+.review-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.review-rating span {
+    color: #FFD700;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.review-description {
+    margin-top: 0.5rem;
+    font-size: 23px;
+}
+
+.no-reviews{
+   color: #b3c1d1;
+   font-size: 20px;
+   text-align: center;
+   width: 100%;
+   margin: 2rem 0;
+}
+
+.profile-pictures{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 64px;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+}
+
+.review-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.review-username{
+    font-weight: 600;
+    color: #ffb347;
+    margin-bottom: 0.2rem;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+
+.review-rating-stars {
+    margin-bottom: 0.6rem;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+

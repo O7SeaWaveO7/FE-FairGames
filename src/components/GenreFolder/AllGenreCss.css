@@ -1,0 +1,55 @@
+/* ListGenre.css */
+
+.page-container {
+  padding: 20px;
+  text-align: center;
+  max-width: 900px; /* Limit width of the list container */
+  margin: 20px auto; /* Center the list container */
+  background-color: #2b3a4a; /* Match form-container background for overall list box */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.heading-AllGenre {
+  font-size: 2rem;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+}
+.genre-card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px; /* Space between cards */
+  justify-content: center; /* Center cards in the grid */
+}
+
+.genre-card {
+  padding: 20px;
+  background-color: #1a2a3a; /* Background color matches the form-input background */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px; /* Fixed height for cards for uniformity */
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.genre-card:hover {
+  transform: translateY(-5px); /* Slight lift effect on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.genre-card h3 {
+  font-size: 1.2rem;
+  color: #007bff; /* A consistent accent color for genre names */
+  margin: 0;
+  text-align: center;
+  word-break: break-word; /* Prevents long names from overflowing */
+}
+
+.no-genres-message {
+  color: #a0a0a0;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  grid-column: 1 / -1; /* Make message span full width of the grid */
+}

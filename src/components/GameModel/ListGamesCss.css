@@ -1,0 +1,55 @@
+.game-list-container { /* Changed class name */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.game-item-card { /* Changed class name */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: #7b1e3b; /* A reddish-purple background, consistent with other styles you provided */
+  color: #fff; /* White text for readability against the dark background */
+}
+
+.game-item-card h3 {
+  color: #fff; /* Ensure heading is white */
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.game-item-card p {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.game-item-card strong {
+  font-weight: bold;
+}
+
+.game-item-card ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}
+
+.game-item-card li {
+  margin-bottom: 0.25rem;
+}
+
+.game-item-card a {
+  color: #a7d9f2; /* A lighter blue for links, making them clickable */
+  text-decoration: none;
+}
+
+.game-item-card a:hover {
+  text-decoration: underline;
+}
+
+.game-item-image { /* Changed class name */
+  max-width: 100px;
+  height: auto; /* Maintain aspect ratio */
+  margin-top: 1rem;
+  border-radius: 4px; /* Slightly rounded corners for images */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+}

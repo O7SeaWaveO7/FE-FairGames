@@ -1,0 +1,569 @@
+/* UserPageCss.css */
+
+/* Prevents scrolling on the body/html when the user page is active,
+   crucial for overlays that need to lock the background. */
+.user-page-no-scroll {
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Overall wrapper for the user page, centers content and sets basic styling */
+.user-page-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+  color: #ffffff; /* Default text color */
+}
+
+/* Inner container for the sidebar and main content, sets up flex layout */
+.user-page-container {
+  display: flex;
+  gap: 30px; /* Space between sidebar and main content */
+  max-width: 1200px; /* Limits the overall width of the content */
+  width: 100%;
+  align-items: flex-start; /* Aligns items to the top */
+  max-height: 100%; /* Ensures it doesn't overflow vertical space */
+}
+
+/* Styling for the sidebar component */
+.sidebar {
+  flex-shrink: 0; /* Prevents sidebar from shrinking */
+  width: 280px; /* Fixed width for the sidebar */
+  background-color: #47546b; /* Dark blue-gray background */
+  border-radius: 15px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  height: fit-content; /* Adjusts height based on content */
+  max-height: 100%;
+  overflow-y: auto; /* Adds scroll if content exceeds height */
+}
+
+/* Section for user profile picture and name */
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Styling for the user's profile picture */
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* Makes it a circle */
+  object-fit: cover; /* Ensures image covers the area without distortion */
+  border: 3px solid #6c7c9c; /* Border color */
+  cursor: pointer; /* Indicates clickability */
+}
+
+/* Styling for the user's username */
+.user-name {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Navigation section within the sidebar, e.g., for library categories */
+.library-nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Subtle separator */
+}
+
+/* Title for the library navigation */
+.library-title {
+  font-size: 1.1em;
+  font-weight: normal;
+  color: #b3c1d1; /* Lighter text color */
+  margin: 0;
+  text-align: left;
+}
+
+/* Styles for navigation buttons within the sidebar */
+.nav-button {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #6c7c9c; /* Button background color */
+  color: #ffffff;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.2s ease; /* Smooth hover effect */
+  text-align: left;
+}
+
+.nav-button:hover {
+  background-color: #7d8ea6; /* Darker on hover */
+}
+
+/* Section for profile actions like "Edit Profile" and "Logout" */
+.profile-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: auto; /* Pushes actions to the bottom of the sidebar */
+}
+
+/* General styles for action buttons */
+.action-button {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #6c7c9c; /* Border matching theme */
+  border-radius: 8px;
+  background-color: transparent; /* Transparent background */
+  color: #ffffff;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.action-button:hover {
+  background-color: #6c7c9c;
+  border-color: #6c7c9c;
+}
+
+/* Main content area, takes up remaining space */
+.main-content {
+  flex-grow: 1; /* Allows it to take available space */
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  height: 100%;
+  max-height: calc(100vh - 40px); /* Adjusts for wrapper padding (20px top + 20px bottom) */
+  overflow-y: auto; /* Enables vertical scrolling for content */
+  padding-right: 15px; /* Space for the scrollbar */
+  box-sizing: border-box;
+}
+
+/* Scrollbar styling for main content area */
+.main-content::-webkit-scrollbar {
+  width: 8px;
+}
+.main-content::-webkit-scrollbar-track {
+  background: #5d6c82;
+  border-radius: 10px;
+}
+.main-content::-webkit-scrollbar-thumb {
+  background: #6c7c9c;
+  border-radius: 10px;
+}
+.main-content::-webkit-scrollbar-thumb:hover {
+  background: #7d8ea6;
+}
+
+/* Main title within the content area */
+.main-title {
+  font-size: 2em;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0;
+  flex-shrink: 0; /* Prevents title from shrinking */
+}
+
+/* Styles for a list of reviews or similar content */
+.review-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Individual review card styling */
+.review-card {
+  display: flex;
+  align-items: center;
+  background-color: #47546b;
+  border-radius: 15px;
+  padding: 20px 25px;
+  gap: 20px;
+  border: 1px solid #444;
+  flex-shrink: 0;
+}
+
+/* Game cover image within a review card */
+.game-cover {
+  width: 180px;
+  height: 135px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Container for review details */
+.review-details {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Game title within a review card */
+.game-title {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+}
+
+/* Star rating display */
+.star-rating {
+  margin-bottom: 8px;
+  font-size: 1.2em;
+}
+
+/* Individual star icons */
+.star {
+  color: #999; /* Default gray for unlit stars */
+}
+
+/* Filled star color */
+.star.filled {
+  color: #ffd700; /* Gold for filled stars */
+}
+
+/* Description text for the review */
+.review-description {
+  font-size: 0.95em;
+  color: #b3c1d1;
+  margin: 0;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Limits description to 2 lines */
+  -webkit-box-orient: vertical;
+}
+
+/* Style for a "View More" link */
+.view-more {
+  color: #b3c1d1;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+/* --- Overlay Specific Styles --- */
+/* This ensures the overlay covers the whole screen and centers its content */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Dark semi-transparent background */
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center; /* Centers vertically */
+  z-index: 1000; /* Ensures it's on top of other content */
+}
+
+/* Styling for the content box within the overlay */
+.overlay-content {
+  background-color: #2a3d58; /* Background of the modal box */
+  padding: 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5); /* Subtle shadow for depth */
+  width: 90%; /* Take up 90% of available width */
+  max-width: 500px; /* But not wider than 500px */
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: #ffffff;
+  position: relative; /* Needed for positioning the close button */
+}
+
+.overlay-content h2 {
+  margin-top: 0;
+  color: #a7d9f2;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.form-group label {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.form-group input {
+  padding: 0.75rem;
+  border-radius: 5px;
+  border: 1px solid #3b4d6b;
+  background-color: #1a2a44;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.pfp-preview {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #7b1e3b;
+  margin-top: 1rem;
+  align-self: center;
+}
+
+.overlay-actions {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.save-button,
+.cancel-button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  flex: 1;
+}
+
+.save-button {
+  background-color: #7b1e3b;
+  color: #fff;
+}
+
+.save-button:hover {
+  background-color: #b33939;
+  transform: translateY(-2px);
+}
+
+.cancel-button {
+  background-color: #444;
+  color: #fff;
+}
+
+.cancel-button:hover {
+  background-color: #666;
+  transform: translateY(-2px);
+}
+
+.edit-error {
+  color: #ff6347;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.edit-success {
+  color: #3cb371;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* --- New Styles for the Update Profile Overlay --- */
+
+/* Close button for overlays */
+.close-button {
+  position: absolute;
+  top: 15px; /* Adjust as needed for spacing */
+  right: 15px; /* Adjust as needed for spacing */
+  background: none;
+  border: none;
+  font-size: 1.8rem; /* Make it more prominent */
+  cursor: pointer;
+  color: #a7d9f2; /* Lighter color for visibility on dark background */
+  transition: color 0.2s ease;
+}
+
+.close-button:hover {
+  color: #ffffff; /* White on hover */
+}
+
+/* Specific styles for the Update Profile form elements when in overlay */
+.update-profile-container {
+  /* No need for padding here if overlay-content already has it */
+  padding: 0;
+  width: 100%; /* Ensure it fills its parent overlay-content */
+}
+
+.update-profile-title {
+  text-align: center;
+  color: #a7d9f2; /* Matching the overlay h2 color */
+  margin-bottom: 20px;
+  font-size: 2rem; /* Consistent with other overlay titles */
+}
+
+.update-profile-form .form-group {
+  margin-bottom: 15px;
+}
+
+.update-profile-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #b3c1d1; /* Lighter color for labels */
+}
+
+.update-profile-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #3b4d6b; /* Darker border */
+  border-radius: 5px;
+  background-color: #1a2a44; /* Darker background */
+  color: #ffffff;
+  font-size: 1rem;
+  box-sizing: border-box; /* Include padding in width */
+}
+
+.update-profile-input:disabled {
+  background-color: #2a3d58; /* Slightly lighter disabled background */
+  color: #889bb0; /* Faded text for disabled */
+  cursor: not-allowed;
+}
+
+.update-profile-button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #7b1e3b; /* Action color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.update-profile-button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.update-profile-button:hover:not(:disabled) {
+  background-color: #b33939; /* Darker on hover */
+  transform: translateY(-2px);
+}
+
+.message {
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.message.error {
+  background-color: #ffe0e0;
+  color: #cc0000;
+  border: 1px solid #cc0000;
+}
+
+.message.success {
+  background-color: #e0ffe0;
+  color: #008000;
+  border: 1px solid #008000;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 768px) {
+  .user-page-no-scroll {
+    overflow: auto;
+    height: auto;
+  }
+
+  .user-page-wrapper {
+    height: auto;
+    padding: 15px;
+  }
+
+  .user-page-container {
+    flex-direction: column; /* Stacks sidebar and main content vertically */
+    align-items: center;
+    max-height: none;
+  }
+
+  .sidebar {
+    width: 100%; /* Sidebar takes full width */
+    max-width: 400px; /* Limits sidebar max width */
+    padding: 20px;
+    margin-bottom: 20px;
+    max-height: none;
+    overflow-y: visible; /* Allows content to flow without internal scroll */
+  }
+
+  .main-content {
+    width: 100%;
+    max-width: 600px;
+    max-height: none;
+    overflow-y: visible;
+    padding-right: 0; /* Removes scrollbar padding */
+  }
+
+  .review-card {
+    flex-direction: column; /* Stacks image and details vertically */
+    text-align: center;
+    padding: 15px 20px;
+  }
+
+  .game-cover {
+    width: 150px;
+    height: 112px;
+    margin-bottom: 15px;
+  }
+
+  .game-title {
+    font-size: 1.2em;
+  }
+
+  .star-rating {
+    font-size: 1.1em;
+  }
+
+  .review-description {
+    font-size: 0.9em;
+    -webkit-line-clamp: 4; /* Allows more lines for description */
+  }
+
+  /* Overlay responsiveness for smaller screens */
+  .overlay-content {
+    padding: 1.5rem; /* Reduce padding on smaller screens */
+    width: 95%; /* Take up more width on smaller screens */
+  }
+
+  .overlay-content h2,
+  .update-profile-title {
+    font-size: 1.5rem; /* Smaller font size for titles */
+  }
+
+  .close-button {
+    font-size: 1.5rem; /* Smaller close button */
+    top: 10px;
+    right: 10px;
+  }
+
+  .save-button,
+  .cancel-button,
+  .update-profile-button {
+    padding: 0.7rem 1rem; 
+    font-size: 0.95rem;
+  }
+}
